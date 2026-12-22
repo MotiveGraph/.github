@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' 'self' file:; font-src data:; script-src 'unsafe-inline'; img-src 'self' file: data:; form-action 'none'; base-uri 'none'">
+<title>Motive Graph · Handbook</title>
+<style>
+:root{color-scheme:light dark;--paper:white;--ink:#16303a;--sub:#48616b;--soft:#f1f6f7;--rule:#d4e1e3;--link:#075b76;--accent:#006750;--focus:#ae431e}
+@media(prefers-color-scheme:dark){:root{--paper:#101820;--ink:#ebf3f5;--sub:#b5c7cd;--soft:#1b2933;--rule:#344b58;--link:#89d7ff;--accent:#9de5c8;--focus:#ffab87}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.61 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{border-bottom:1px solid var(--rule)}.head,.layout{max-width:1260px;margin:auto;padding-inline:clamp(16px,4vw,50px)}
+.head{min-height:68px;display:flex;gap:14px;align-items:center;justify-content:space-between;padding-block:13px;flex-wrap:wrap}
+.head a{font-weight:650;font-size:18px;text-decoration:none}.head a:first-child{color:var(--ink)}.head a:last-child{font-size:15px}
+.layout{display:grid;grid-template-columns:242px minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start;padding-top:30px}
+aside{position:sticky;top:18px;max-height:calc(100dvh - 36px);overflow:auto;scrollbar-width:thin;padding:0 10px 8px 4px}
+nav{display:grid;gap:3px;margin:15px 0}
+nav a{font-size:15px;line-height:1.3;color:var(--sub);text-decoration:none;padding:9px 10px;border-radius:4px}
+nav a:hover,nav a[aria-current]{background:var(--soft);color:var(--accent)}nav a[aria-current]{font-weight:700;box-shadow:inset 3px 0 var(--accent)}
+input{font:inherit;font-size:16px;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:5px;min-width:0;width:100%;padding:10px 12px}
+label{font-weight:600;font-size:15px;display:block;margin:3px 0 8px}.nothing{color:var(--sub);font-size:15px}
+main{min-width:0;max-width:866px}article{padding-bottom:45px;overflow-wrap:anywhere;outline:none}article:focus-visible{outline:0}
+a{color:var(--link);text-underline-offset:3px}p{margin:1em 0}picture{display:block}picture img{display:block;width:100%;height:auto;border-radius:5px}
+h1:has(picture){margin:0}h1:has(picture)+p a{font-size:15px;display:inline-block;margin:2px 0}
+h1,h2,h3,h4{letter-spacing:-.023em;text-wrap:balance;line-height:1.2;margin:1.6em 0 .55em}
+h1{margin-top:0;font-size:clamp(29px,4vw,42px)}h2{border-bottom:1px solid var(--rule);padding-bottom:11px;font-size:clamp(22px,2.25vw,29px)}h3{font-size:21px}
+pre,code{font-family:Consolas,monospace;font-size:.9em}code{background:var(--soft);word-break:normal;white-space:normal;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;word-break:break-word;background:#102a37;color:#e6f7f2;padding:18px 21px;line-height:1.47;border-radius:6px}
+pre code{white-space:pre-wrap;background:none;padding:0;font-size:1em}blockquote{margin:24px 0;padding:9px 17px;color:var(--sub);border-left:3px solid var(--accent)}
+.table{max-width:100%;overflow:auto;margin:16px 0}table{border-collapse:collapse;font-size:16px;width:100%;text-align:left;line-height:1.46}
+th,td{border:1px solid var(--rule);vertical-align:top;padding:10px 12px;min-width:108px}th{background:var(--soft)}td:first-child{font-weight:550}
+li{margin:8px 0}ul,ol{padding-left:1.35em}
+.raw{border-top:1px solid var(--rule);padding:16px 0;color:var(--sub);font-size:15px}
+button{border:1px solid var(--rule);color:var(--link);background:var(--paper);border-radius:5px;font:inherit;min-height:44px;padding:5px 12px;cursor:pointer}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+[hidden],.mobile{display:none!important}
+@media(max-width:920px){.layout{grid-template-columns:1fr;padding-top:16px;gap:12px;margin:auto;max-width:820px}.mobile{display:block!important}aside{position:static;max-height:none;padding:0;overflow:visible}.enhanced aside:not(.open) .contents{display:none}body{font-size:16px}pre{padding:14px}nav a{min-height:42px}.head a:first-child{font-size:17px}.head{gap:6px 14px}.head a:last-child{font-size:14px}}
+@media print{aside,header,.raw{display:none}.layout{display:block}article{break-after:page}pre{color:black;background:white}}
+</style><link rel="stylesheet" href="design/fonts.css"><link rel="stylesheet" href="design/theme.css"></head>
+<body class="manual"><header><div class="head"><a href="#doc-readme">Motive Graph</a><a href="Review.html">Explore the case</a></div></header>
+<div class="layout"><aside><button class="mobile" aria-expanded="false" aria-controls="contents">Find a guide</button><div id="contents" class="contents">
+<label for="find">Search this handbook</label><input id="find" type="search" autocomplete="off" placeholder="Topic or field name">
+<nav aria-label="Handbook"><a href="#doc-readme">Overview</a>
+<a href="#doc-decision">How a withdrawal reaches a queued draft</a>
+<a href="#doc-design--readme">Type and illustrations</a>
+<a href="#doc-practice">Motive Graph</a>
+<a href="#doc-work">Four worked decisions</a></nav><p role="status" class="nothing" hidden>No matching guides. Try another term.</p></div></aside>
+<main><article id="doc-readme" tabindex="-1" aria-label="Overview"><h1><picture>  <source media="(max-width: 600px)" srcset="images/overview-small.svg">  <img src="images/overview.svg" width="1200" alt="Motive Graph. The living graph behind revenue. A change in one part of a deal can shift the best next action."></picture></h1>
+<p><a href="https://github.com/MotiveGraph/deal-desk"><strong>Explore Deal Desk</strong></a>   ·   <a href="#doc-work">Worked decisions</a>   ·   <a href="#doc-decision">Trace a revision</a>   ·   <a href="#doc-practice">Practice cases</a></p>
+<p>A customer wants a second office on the quote. Which facts can the seller keep, which approvals need to reopen, and what can the business still deliver?</p>
+<p>Motive Graph connects buyer evidence, market signals and operating constraints. The examples below isolate decisions a team can inspect with a few local files.</p>
+<h2 id="doc-readme___the-price-of-keeping-two-promises">The price of keeping two promises</h2>
+<p>A new job would contribute $890. It needs a slot on Monday or Tuesday. Both are booked. Either existing job can move to Friday for $100, with the owner’s permission.</p>
+<picture>  <source media="(max-width: 600px)" srcset="images/decision-small.svg">  <img src="images/decision.svg" width="940" alt="The best flexible schedule earns $3,025. Keeping both promises earns $2,235."></picture>
+<p><strong>One release is worth $790.</strong> The two routes to that gain are alternatives. Adding their values would count the same new job twice. The commercial owner still decides whether the move is acceptable.</p>
+<p><a href="Review.html">Change the incoming contribution offline</a> · <a href="#doc-practice">Inspect a quote after its evidence changes</a></p>
+<h2 id="doc-readme___follow-the-decision-through-the-system">Follow the decision through the system</h2>
+<div class="table" tabindex="0"><table><thead><tr><th>Moment</th><th>Question</th></tr></thead><tbody><tr><td><a href="https://github.com/MotiveGraph/deal-desk">Deal Desk</a></td><td>What is the least disruptive change that makes room for the new work?</td></tr><tr><td><a href="https://github.com/MotiveGraph/approval-graph">Approval Graph</a></td><td>If the site changes, why do territory and commission reopen while credit stays intact?</td></tr><tr><td><a href="https://github.com/MotiveGraph/wait-or-act">Wait or Act</a></td><td>How much does one more minute cost when the fallback expires?</td></tr><tr><td><a href="https://github.com/MotiveGraph/delivery-recovery">Delivery Recovery</a></td><td>A response is lost. How do you confirm the original event without another submission?</td></tr></tbody></table></div>
+<p>Each example has its own fictional inputs and limits. None contacts a buyer, changes a live agreement or proves an external provider’s behavior. Download the complete profile folder to <a href="Handbook.html">search the handbook</a> and run the exercises locally. <a href="#doc-design--readme">Design credits</a></p><p class="raw"><a href="README.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-decision" tabindex="-1" aria-label="How a withdrawal reaches a queued draft"><h1 id="doc-decision___how-a-withdrawal-reaches-a-queued-draft">How a withdrawal reaches a queued draft</h1>
+<p><strong>This exercise uses fictional evidence, permissions and drafts.</strong></p>
+<div class="table" tabindex="0"><table><thead><tr><th>Boundary</th><th>Trusted input</th><th>Output</th><th>What must stop it</th></tr></thead><tbody><tr><td>Evidence</td><td>Subject, purpose, reader, effective time and time learned</td><td>Permitted source versions</td><td>A missing grant or revoked scope</td></tr><tr><td>Choice</td><td>Eligible alternatives, terms, capacity and deadlines</td><td>Feasible order and binding constraint</td><td>Missing target, unavailable resource or expired option</td></tr><tr><td>Review</td><td>Exact source set, order, price, dates and reviewer decision</td><td>A grant for one local draft</td><td>Any mismatch or expired review</td></tr><tr><td>Handoff</td><td>Current permission, payload revision and prior attempt</td><td>Local receipt or reserved uncertainty</td><td>Stale inputs or unresolved prior effect</td></tr></tbody></table></div>
+<h2 id="doc-decision___replay-a-correction">Replay a correction</h2>
+<p>At 09:10 the reviewer knows E1. At 09:11 a correction arrives, effective 09:07. Ask about 09:08 using each knowledge cutoff. The earlier view still explains the old decision. The later view must stop pending work. A reader authorized only for W should receive only W in either view.</p>
+<p>A reused answer can be wrong even if its winning source never changed. Add a newly eligible alternative that fits the same capacity and costs less. Compare the chosen plan and its support to a full recomputation. If they differ, disable reuse for that decision.</p>
+<h2 id="doc-decision___recover-a-lost-acknowledgement">Recover a lost acknowledgement</h2>
+<p>Imagine a local worker has started. A receipt may have been written elsewhere before the worker stopped. Keep the attempt ID and the reservation. Read back that same request. Confirm only on a matching receipt. Keep conflicting or partial evidence unresolved. A later withdrawal can prevent future work without rewriting a confirmed past effect.</p>
+<p>This is a design exercise. Timing, provider behavior and authority in a real system need separate verification. <a href="#doc-readme">Return to the four decisions</a></p><p class="raw"><a href="decision.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-design--readme" tabindex="-1" aria-label="Type and illustrations"><h1 id="doc-design--readme___type-and-illustrations">Type and illustrations</h1>
+<p>The original portfolio and Motive Graph drawings use the same ink, cobalt and paper palette as the sites. The drawings and marks retain their own ownership.</p>
+<p>The embedded typefaces come with their own terms. Read the notices for <a href="design/geist-OFL.txt">Geist</a>, <a href="design/ibm-plex-mono-OFL.txt">IBM Plex Mono</a> and <a href="design/newsreader-OFL.txt">Newsreader</a>.</p><p class="raw"><a href="design/README.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-practice" tabindex="-1" aria-label="Motive Graph"><h1 id="doc-practice___motive-graph">Motive Graph</h1>
+<p><strong>This fictional delivery example uses made-up stops, approvals and prices.</strong></p>
+<p><strong>The price is $427.50. The trip is 22 units. Why stop the draft?</strong></p>
+<div class="table" tabindex="0"><table><thead><tr><th>What the reviewer knows</th><th>Stops</th><th>Quote</th><th>Held</th></tr></thead><tbody><tr><td>E qualifies under E1 and has approval G1</td><td>E → Q → W</td><td>$427.50</td><td>$0</td></tr><tr><td>E2 withdraws E1</td><td>W → Q</td><td>$427.50</td><td>$427.50</td></tr><tr><td>E qualifies again under E3</td><td>E → Q → W</td><td>$427.50</td><td>$427.50</td></tr><tr><td>A new review grants G2</td><td>E → Q → W</td><td>$427.50</td><td>$0</td></tr></tbody></table></div>
+<p>A totals check misses both failures. In the second row the crew skips the quoted site. In the third the reviewer has never approved the new evidence.</p>
+<h2 id="doc-practice___follow-one-decision">Follow one decision</h2>
+<p><a href="#doc-decision">Source and scope → feasible plan → exact review → durable receipt</a></p>
+<p>An operator can challenge a decision by removing one source. An engineer can test whether a new alternative, an expired permission or a restart changes the result. An uncertain handoff keeps its reservation while the team investigates.</p>
+<h2 id="doc-practice___try-the-next-constraint">Try the next constraint</h2>
+<p>Suppose a customer can receive a delivery before Sunday. Sales can ask about Friday availability but cannot see the crew schedule. If the worst extra cost of a Friday solution is $60, a $59 allowance rules it out. A $45 Saturday alternative that works in every schedule still fits. Changing one dollar can change which question is worth asking.</p>
+<p>These examples use invented schedules and local previews. A feasible plan still requires current authority. When rules change, preserve the old decision and verify the new one against a fresh case.</p><p class="raw"><a href="practice.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-work" tabindex="-1" aria-label="Four worked decisions"><h1 id="doc-work___four-worked-decisions">Four worked decisions</h1>
+<p><a href="#doc-readme">Profile</a> · <a href="Review.html">Interactive example</a> · <a href="#doc-practice">Additional scenarios</a></p>
+<p>Use the questions before reading the answer. Every example uses fictional data. The cases use separate records and assumptions.</p>
+<h2 id="doc-work___deal-desk">Deal Desk</h2>
+<p><strong>What is the cost of keeping both promises?</strong></p>
+<p>The desk can keep both commitments for $2,235 or reconsider one for $3,025. Either of two releases recovers $790.</p>
+<p><strong>Decision</strong></p>
+<p>Price the joint constraint once. Show the owner both feasible alternatives and the work each would displace.</p>
+<p><strong>Change one input</strong></p>
+<p>Change resource availability and recompute the alternatives. A previously feasible exception can disappear.</p>
+<h2 id="doc-work___approval-graph">Approval Graph</h2>
+<p><strong>Which approvals depend on the corrected site?</strong></p>
+<p>Territory used the observed branch. Commission depended on territory. Credit used expected site and currency.</p>
+<p><strong>Decision</strong></p>
+<p>Reopen territory and commission. Keep the credit rationale visible because neither declared input changed.</p>
+<p><strong>Change one input</strong></p>
+<p>Mark the dependency register incomplete. A safe review can no longer say which decisions are unaffected.</p>
+<h2 id="doc-work___wait-or-act">Wait or Act</h2>
+<p><strong>Can we afford to wait for clarification?</strong></p>
+<p>In a separate case, the desk can take $1,100 now. Asking costs $50. The fallback closes at minute 12. The current minute is six.</p>
+<p><strong>Decision</strong></p>
+<p>A two-minute delay risks $50. A six-minute delay risks $1,150 because the fallback is unavailable on silence. The desk needs a $1,050 floor.</p>
+<p><strong>Change one input</strong></p>
+<p>Move the answer from one minute before the deadline to the deadline itself. The guarantee disappears.</p>
+<h2 id="doc-work___delivery-recovery">Delivery Recovery</h2>
+<p><strong>Did a timeout mean the action failed?</strong></p>
+<p>A provider applied decision 22 and lost the reply. The request remains unresolved locally.</p>
+<p><strong>Decision</strong></p>
+<p>Read the original event back. Confirm one effect and zero fresh submissions. If authorized, restore with a distinct event linked to decision 22.</p>
+<p><strong>Change one input</strong></p>
+<p>Check the journal after restoration. It should show two confirmed events, one compensation and no open duty.</p>
+<h2 id="doc-work___keep-exploring">Keep exploring</h2>
+<p>Trace a withdrawn site approval through a route, a quote and a queued draft. <a href="#doc-practice">Open the field notes</a> or <a href="#doc-decision">follow the decision</a>.</p><p class="raw"><a href="work.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article></main></div>
+<script>
+const pages=[...document.querySelectorAll('article')], items=[...document.querySelectorAll('nav a')]
+const aside=document.querySelector('aside'), menu=aside.querySelector('button'), search=document.querySelector('#find')
+const index=pages.map((p,i)=>(items[i].textContent+' '+p.textContent).toLowerCase())
+function filter(){
+  const words=search.value.toLowerCase().trim().split(/\s+/)
+  items.forEach((item,i)=>{item.hidden=!words.every(w=>index[i].includes(w))})
+  document.querySelector('.nothing').hidden=items.some(el=>!el.hidden)
+}
+function setMenu(open){
+  aside.classList.toggle('open',open)
+  menu.setAttribute('aria-expanded',String(open))
+  if(open) search.focus()
+}
+function display(focus){
+  const target=document.getElementById(location.hash.slice(1))||pages[0]
+  const here=target.closest('article')||pages[0]
+  setMenu(false)
+  if(search.value){search.value="";filter()}
+  items.forEach((a,i)=>{
+    pages[i].hidden=pages[i]!==here
+    if (pages[i]===here) a.setAttribute('aria-current','page')
+    else a.removeAttribute('aria-current')
+  })
+  if (focus) here.focus({preventScroll:true})
+  if(here===target) window.scrollTo(0,0)
+  else target.scrollIntoView()
+}
+search.addEventListener('input',filter)
+menu.addEventListener('click',()=>setMenu(!aside.classList.contains('open')))
+aside.addEventListener('keydown',e=>{if(e.key==='Escape'&&aside.classList.contains('open')){setMenu(false);menu.focus()}})
+document.addEventListener('click',e=>{
+  const link=e.target.closest('a')
+  if (link&&link.hash&&link.hash===location.hash&&link.pathname===location.pathname) display(true)
+})
+window.addEventListener('hashchange',()=>display(true))
+document.documentElement.classList.add('enhanced')
+display(false)
+</script></body></html>
