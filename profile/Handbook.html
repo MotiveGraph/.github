@@ -33,27 +33,158 @@ button{border:1px solid var(--rule);color:var(--link);background:var(--paper);bo
 [hidden],.mobile{display:none!important}
 @media(max-width:920px){.layout{grid-template-columns:1fr;padding-top:16px;gap:12px;margin:auto;max-width:820px}.mobile{display:block!important}aside{position:static;max-height:none;padding:0;overflow:visible}.enhanced aside:not(.open) .contents{display:none}body{font-size:16px}pre{padding:14px}nav a{min-height:42px}.head a:first-child{font-size:17px}.head{gap:6px 14px}.head a:last-child{font-size:14px}}
 @media print{aside,header,.raw{display:none}.layout{display:block}article{break-after:page}pre{color:black;background:white}}
-</style><link rel="stylesheet" href="design/fonts.css"><link rel="stylesheet" href="design/theme.css"></head>
-<body class="manual"><header><div class="head"><a href="#doc-readme">Motive Graph</a><a href="Review.html">Explore the case</a></div></header>
+</style><link rel="stylesheet" href="design/fonts.css"><link rel="stylesheet" href="design/theme.css"><style>
+.manual .head,.manual .layout{max-width:1320px}
+.manual header{background:var(--paper)}
+.manual .head{min-height:74px}
+.manual .head a:first-child{letter-spacing:-.035em;font-weight:610}
+.manual .head a:last-child{font-size:15px;font-weight:540;text-decoration:underline;text-underline-offset:4px}
+.manual aside nav{border-top:1px solid var(--rule);padding-top:10px}
+.manual aside a,.manual input,.manual button,.manual select{border-radius:2px}
+.manual aside a[aria-current=page]{color:var(--link);background:#edf1ff;box-shadow:inset 2px 0 var(--link)}
+.manual aside a:hover{color:var(--link)}
+.manual aside input{padding-inline:12px}
+.manual aside label{font-size:14px;font-weight:580}
+.manual .head .identity{display:flex;gap:14px;align-items:baseline}
+.manual .kind{font:490 12px/1.4 Consolas,monospace;letter-spacing:.05em;color:var(--link)}
+.manual article .raw{padding-top:22px;margin-top:44px}
+.manual main{max-width:930px}
+.manual article h2{margin-top:1.55em;line-height:1.2;font-weight:540}
+.manual article h1:has(picture){border-bottom:1px solid var(--rule);margin-bottom:24px}
+.manual article h1:has(picture)+p{font-size:clamp(17px,1.4vw,20px);line-height:1.48;letter-spacing:-.015em}
+.manual article p{max-width:80ch}
+.manual article h1:has(picture)+p+p{font-size:.95em}
+.manual a{text-decoration-color:#8299ff;overflow-wrap:anywhere}
+.manual a:hover{text-decoration-color:currentColor}
+.manual .jump{display:grid;grid-template-columns:max-content minmax(0,1fr);align-items:center;gap:15px;padding-bottom:14px;border-bottom:1px solid var(--rule);margin-bottom:20px}
+.manual .jump span{font:500 13px/1.25 Consolas,monospace;letter-spacing:.03em;color:var(--sub)}
+.manual select{font:480 15px/1.35 Geist,Arial,sans-serif;background:var(--paper);color:var(--link);width:100%;max-width:100%;min-width:0;min-height:39px;padding:5px 10px;border:1px solid var(--rule);cursor:pointer}
+.manual table{border:0;font-size:clamp(15px,1.2vw,16px);line-height:1.47}
+.manual td,.manual th{border:0;border-bottom:1px solid var(--rule);padding:13px 15px 13px 9px}
+.manual th{font-weight:580;background:var(--soft);border-top:1px solid var(--rule)}
+.manual td:first-child{font-weight:550}
+.manual th:first-child,.manual td:first-child{padding-left:12px}
+.manual td a{font-weight:500}
+.manual tbody tr:hover{background:#f6f8ff}
+.manual .table{margin:22px 0}
+.manual article pre{background:#0e142a;color:#f1f4ff;border-radius:2px;font-size:14px;padding:18px 22px;line-height:1.65}
+.manual article picture{margin-block:24px}
+.manual article figure{margin:1.45em 0 1.8em}
+.manual article figure picture{margin:0}
+.manual figcaption{color:var(--sub);font:440 15px/1.45 Geist,Arial,sans-serif;border-left:2px solid var(--link);margin:13px 1px 0;padding-left:12px}
+.manual article h1 picture{margin:0}
+.manual article picture img{border-radius:0}
+.manual article p code{font-size:.85em}
+.manual a[target=_blank]:after{content:" ↗";font-size:.85em}
+@media (max-width:920px){
+.manual .head{min-height:60px}
+.manual .layout{gap:12px}
+.manual .head .identity{gap:10px}
+.manual .head a:last-child{font-size:14px}
+.manual aside button{width:100%;text-align:left;font-weight:530}
+.manual aside button:after{content:" +";float:right}
+.manual aside button[aria-expanded=true]:after{content:" −"}
+.manual nav{max-height:54dvh;overflow:auto}
+.manual .jump{border:0;padding:0;margin-bottom:14px}
+.manual .jump select{font-size:16px;min-height:44px}
+.manual .jump span{font-size:12px}
+.manual table{font-size:15px}
+.manual aside .contents{margin-top:14px}
+}
+@media(max-width:660px){
+.manual .head .kind{display:none}
+.manual .head a:first-child{font-size:18px}
+.manual .head a:last-child{font-size:13px}
+.manual article h2{font-size:23px}
+.manual h1{hyphens:auto}
+.manual .intro-table table,.manual .intro-table tbody,.manual .intro-table tr{display:block;width:100%}
+.manual .intro-table thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.manual .intro-table td,.manual .intro-table td:first-child{display:block;min-width:0;border:0;padding:3px 0}
+.manual .intro-table tr{border-bottom:1px solid var(--rule);padding:11px 0}
+.manual .intro-table tr:first-child{border-top:1px solid var(--rule)}
+.manual .intro-table td:first-child{font-size:17px;font-weight:600}
+.manual .intro-table td:last-child{padding-bottom:7px}
+.manual article pre{font-size:13px;padding:14px}
+.manual .intro-table{margin-top:20px}
+}
+@media print{.manual .jump{display:none}.manual article pre{background:transparent;color:#000}}
+</style></head>
+<body class="manual"><header><div class="head"><div class="identity"><a href="#doc-readme">Motive Graph</a><span class="kind">FIELD GUIDE</span></div><a href="Review.html">Explore the case</a></div></header>
 <div class="layout"><aside><button class="mobile" aria-expanded="false" aria-controls="contents">Find a guide</button><div id="contents" class="contents">
 <label for="find">Search this handbook</label><input id="find" type="search" autocomplete="off" placeholder="Topic or field name">
 <nav aria-label="Handbook"><a href="#doc-readme">Overview</a>
+<a href="#doc-architecture">Agent architecture</a>
+<a href="#doc-work">Projects</a>
 <a href="#doc-decision">How a withdrawal reaches a queued draft</a>
-<a href="#doc-design--readme">Type and illustrations</a>
-<a href="#doc-practice">Motive Graph</a>
-<a href="#doc-work">Four worked decisions</a></nav><p role="status" class="nothing" hidden>No matching guides. Try another term.</p></div></aside>
-<main><article id="doc-readme" tabindex="-1" aria-label="Overview"><h1><picture>  <source media="(max-width: 600px)" srcset="images/overview-small.svg">  <img src="images/overview.svg" width="1200" alt="Motive Graph. The living graph behind revenue. A change in one part of a deal can shift the best next action."></picture></h1>
-<p><a href="https://github.com/MotiveGraph/deal-desk"><strong>Explore Deal Desk</strong></a>   ·   <a href="#doc-work">Worked decisions</a>   ·   <a href="#doc-decision">Trace a revision</a>   ·   <a href="#doc-practice">Practice cases</a></p>
-<p>A customer wants a second office on the quote. Which facts can the seller keep, which approvals need to reopen, and what can the business still deliver?</p>
-<p>Motive Graph connects buyer evidence, market signals and operating constraints. The examples below isolate decisions a team can inspect with a few local files.</p>
-<h2 id="doc-readme___the-price-of-keeping-two-promises">The price of keeping two promises</h2>
-<p>A new job would contribute $890. It needs a slot on Monday or Tuesday. Both are booked. Either existing job can move to Friday for $100, with the owner’s permission.</p>
-<picture>  <source media="(max-width: 600px)" srcset="images/decision-small.svg">  <img src="images/decision.svg" width="940" alt="The best flexible schedule earns $3,025. Keeping both promises earns $2,235."></picture>
-<p><strong>One release is worth $790.</strong> The two routes to that gain are alternatives. Adding their values would count the same new job twice. The commercial owner still decides whether the move is acceptable.</p>
-<p><a href="Review.html">Change the incoming contribution offline</a> · <a href="#doc-practice">Inspect a quote after its evidence changes</a></p>
-<h2 id="doc-readme___follow-the-decision-through-the-system">Follow the decision through the system</h2>
-<div class="table" tabindex="0"><table><thead><tr><th>Moment</th><th>Question</th></tr></thead><tbody><tr><td><a href="https://github.com/MotiveGraph/deal-desk">Deal Desk</a></td><td>What is the least disruptive change that makes room for the new work?</td></tr><tr><td><a href="https://github.com/MotiveGraph/approval-graph">Approval Graph</a></td><td>If the site changes, why do territory and commission reopen while credit stays intact?</td></tr><tr><td><a href="https://github.com/MotiveGraph/wait-or-act">Wait or Act</a></td><td>How much does one more minute cost when the fallback expires?</td></tr><tr><td><a href="https://github.com/MotiveGraph/delivery-recovery">Delivery Recovery</a></td><td>A response is lost. How do you confirm the original event without another submission?</td></tr></tbody></table></div>
-<p>Each example has its own fictional inputs and limits. None contacts a buyer, changes a live agreement or proves an external provider’s behavior. Download the complete profile folder to <a href="Handbook.html">search the handbook</a> and run the exercises locally. <a href="#doc-design--readme">Design credits</a></p><p class="raw"><a href="README.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<a href="#doc-design--readme">Motive Graph illustrations</a>
+<a href="#doc-practice">Motive Graph</a></nav><p role="status" class="nothing" hidden>No matching guides. Try another term.</p></div></aside>
+<main><label id="section-nav" class="jump" hidden><span>ON THIS PAGE</span><select aria-label="Jump to section"></select></label><article id="doc-readme" tabindex="-1" aria-label="Overview"><h1><picture>  <source media="(max-width: 600px)" srcset="images/overview-small.svg">  <img src="images/overview.svg" width="1200" alt="Motive Graph · Context graphs for GTM agents. Connect buyer evidence to decisions, permissions and verified actions."></picture></h1>
+<p><strong>A buyer adds a second office after a proposal is approved.</strong> The original price still covers the first office. The combined quote needs another decision. A request for separate invoices can move forward internally while the buyer’s email hold stays in force.</p>
+<p>Motive Graph is the system I’m building to give autonomous revenue agents a shared account history and a way to tell which actions are still valid.</p>
+<p><a href="#doc-architecture"><strong>Architecture</strong></a>   ·   <a href="#doc-decision">Trace a correction</a>   ·   <a href="#doc-work">Compare four decisions</a>   ·   <a href="https://github.com/MotiveGraph/delivery-recovery/blob/main/motivegraph_ledger/delivery.py">Inspect the delivery journal</a></p>
+<h2 id="doc-readme___two-graphs-and-an-execution-harness">Two graphs and an execution harness</h2>
+<ul><li><strong>Context graph.</strong> Connect people, operating sites, roles, opportunities and commitments to source versions. Record both when a fact applied and when the system learned it. A buyer’s motive stays a hypothesis with supporting and conflicting evidence.</li><li><strong>Decision graph.</strong> Record the facts, alternatives, constraints and permissions behind each decision. A source correction can invalidate a conclusion even when the underlying account has barely changed.</li><li><strong>Execution harness.</strong> Check the role, target, operation and revision before a write. Record the intent, verify the resulting state and keep an uncertain effect open until it can be reconciled.</li></ul>
+<h2 id="doc-readme___what-needs-another-approval">What needs another approval?</h2>
+<p>A correction changes the operating site on a deal. In this fictional register, commission depends on territory. Credit relies on separate evidence.</p>
+<figure data-picture aria-labelledby="fig-1"><picture>  <source media="(max-width: 650px)" srcset="images/dependencies-small.svg">  <img src="images/dependencies.svg" width="1100" alt="One corrected site reopens territory and then commission. Credit remains valid because its evidence is independent."></picture><figcaption id="fig-1">The 2 affected decisions need to be checked in order. Credit can stand.</figcaption></figure>
+<p>The reviewer can reopen territory immediately. Commission must wait for the revised owner. Rerunning every approval would also consume a credit review that the correction never touched.</p>
+<p><a href="https://github.com/MotiveGraph/approval-graph/blob/main/motivegraph/approval_impact.py">Read the dependency traversal</a> · <a href="https://github.com/MotiveGraph/approval-graph/blob/main/docs/bring-your-data.md">Map an approval register</a></p>
+<h2 id="doc-readme___four-components-you-can-inspect">Four components you can inspect</h2>
+<div class="table" tabindex="0"><table><thead><tr><th>Decision</th><th>Public component</th><th>What to inspect</th></tr></thead><tbody><tr><td>Can we make an offer without breaking another promise?</td><td><a href="https://github.com/MotiveGraph/deal-desk">Deal Desk</a></td><td>Feasible schedules and the smallest set of commitments worth revisiting.</td></tr><tr><td>Which decisions depend on the correction?</td><td><a href="https://github.com/MotiveGraph/approval-graph">Approval Graph</a></td><td>Direct dependencies, downstream review order and unaffected evidence.</td></tr><tr><td>Is there time to ask the buyer one more question?</td><td><a href="https://github.com/MotiveGraph/wait-or-act">Wait or Act</a></td><td>Reply timing, fallback expiry and the most the team can lose by waiting.</td></tr><tr><td>Did a timed-out update reach its destination?</td><td><a href="https://github.com/MotiveGraph/delivery-recovery">Delivery Recovery</a></td><td>A durable event ID, a missing response and a readback before another attempt.</td></tr></tbody></table></div>
+<h2 id="doc-readme___the-cost-of-two-promises">The cost of two promises</h2>
+<p>A job can use Monday or Tuesday. Either existing commitment can move with permission. Keeping either one alone leaves a feasible route. Keeping both closes both routes.</p>
+<figure data-picture aria-labelledby="fig-2"><picture>  <source media="(max-width: 600px)" srcset="images/decision-small.svg">  <img src="images/decision.svg" width="940" alt="Fictional scheduling example. The best flexible schedule returns $3,025. Keeping both promises returns $2,235."></picture><figcaption id="fig-2">Both alternatives recover the same $790. Adding them would double count the benefit.</figcaption></figure>
+<p>The owner can recover <strong>$790</strong> by moving one commitment in this fictional schedule. Both alternatives make room for the same job. Counting both would double the opportunity.</p>
+<p><a href="https://github.com/MotiveGraph/deal-desk/blob/main/src/retention.mjs">Inspect the solver</a> · <a href="#doc-practice">Compare the trade-offs</a> · <a href="Handbook.html">Open the offline handbook</a></p>
+<p>These repositories run separate local components. They illustrate the architecture under development. No example grants live authority, contacts a buyer or changes an agreement. <a href="#doc-design--readme">Design credits</a></p><p class="raw"><a href="README.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-architecture" tabindex="-1" aria-label="Agent architecture"><h1 id="doc-architecture___how-an-agent-knows-what-it-can-still-do">How an agent knows what it can still do</h1>
+<p><a href="#doc-readme">Profile</a> · <a href="#doc-decision">Correction timeline</a> · <a href="#doc-work">Public components</a></p>
+<p>A proposal, the buyer’s request and the seller’s permission to save a draft have different lifetimes. Motive Graph tracks which versions an agent relied on so a new request can change the plan without silently expanding the agent’s authority.</p>
+<h2 id="doc-architecture___the-context-graph">The context graph</h2>
+<p>A useful retrieval result includes the subject, the relationship, its source and the time interval in which it applies. A buyer can be a site contact, a proposal reader and a purchasing approver in different contexts.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Question</th><th>Evidence the agent needs</th><th>Reason to hold</th></tr></thead><tbody><tr><td>Who asked for the change?</td><td>Person, site, speaker role and cited source span</td><td>The person matches the parent account but the site is ambiguous.</td></tr><tr><td>Which terms apply?</td><td>Product, offer revision, effective interval and scope</td><td>The new site falls outside the approved scope.</td></tr><tr><td>What did we know then?</td><td>Event time, recorded time, revisions and withdrawals</td><td>A required source had not arrived at the decision cutoff.</td></tr><tr><td>Why might the buyer care?</td><td>Supporting and opposing observations linked to a hypothesis</td><td>The inference has no support or conflicts with a newer source.</td></tr></tbody></table></div>
+<p>The retrieval boundary comes first. Filter by reader, account, purpose and applicable time before ranking evidence. A highly relevant restricted document still cannot supply a claim to that reader.</p>
+<p><a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-motive-brief">Inspect a purpose-scoped brief</a> · <a href="https://github.com/ai-gtm-co/revenue-skills/tree/main/skills/gtm-evidence-expiry">Check evidence expiry</a></p>
+<h2 id="doc-architecture___the-decision-graph">The decision graph</h2>
+<p>Record the target revision, evidence versions, feasible alternatives, binding constraints and policy used at decision time. Follow affected edges from a changed fact to the decisions that used it. Reopen the first eligible review and hold downstream decisions until their prerequisites are settled.</p>
+<p>Checking only the inputs to the winning plan misses a second failure. A newly available alternative can make the previous choice obsolete even if every fact about that choice remains true. Include the candidate population and resource window when deciding whether a plan can be reused.</p>
+<p><a href="https://github.com/MotiveGraph/approval-graph/blob/main/motivegraph/approval_impact.py">Review the dependency implementation</a> · <a href="https://github.com/MotiveGraph/deal-desk/blob/main/src/retention.mjs">Compare feasible schedules</a></p>
+<h2 id="doc-architecture___the-execution-harness">The execution harness</h2>
+<p>A scheduled worker, an inbound event and a user request can all propose the same operation. They should reach the same execution check.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Checkpoint</th><th>Required match</th><th>On disagreement</th></tr></thead><tbody><tr><td>Plan</td><td>Current target, owner, permitted operations and time window</td><td>Rebuild the alternatives.</td></tr><tr><td>Review</td><td>Exact target revision, payload, purpose and authority</td><td>Request a fresh decision.</td></tr><tr><td>Execute</td><td>Current grant and the same operation key</td><td>Block a changed payload or expired grant.</td></tr><tr><td>Reconcile</td><td>Destination, receipt and intended fields</td><td>Preserve uncertainty and the original deadline.</td></tr><tr><td>Learn</td><td>Decision-time features, seller feedback and later outcome</td><td>Keep late evidence out of the earlier replay.</td></tr></tbody></table></div>
+<p>One request can produce several effects. Track the internal memo, the commercial approval and the external message independently. The memo can succeed while the quote waits for a reviewer and the message remains blocked.</p>
+<p><a href="https://github.com/MotiveGraph/delivery-recovery/blob/main/motivegraph_ledger/delivery.py">Read the local journal</a> · <a href="https://github.com/MotiveGraph/delivery-recovery/blob/main/docs/retry-or-not.md">Follow a missing acknowledgment</a></p>
+<h2 id="doc-architecture___what-is-implemented-here">What is implemented here</h2>
+<p>The public tools isolate dependency review, constrained scheduling, timed choices and delivery recovery. Each accepts its own documented inputs and emits a local decision. This page describes the broader design. Production identity, connector permissions, transactional guarantees and provider behavior require verification in the system where an action would occur.</p><p class="raw"><a href="architecture.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<article id="doc-work" tabindex="-1" aria-label="Projects"><h1 id="doc-work___four-decisions-inside-an-agent-harness">Four decisions inside an agent harness</h1>
+<p><a href="#doc-readme">Profile</a> · <a href="Review.html">Offline case</a> · <a href="#doc-practice">Additional scenarios</a></p>
+<p>Follow the constraints on an offer, the facts behind its approvals, the expiry of a fallback and the result of an attempted write. Each component runs independently. These cases use separate fictional records.</p>
+<h2 id="doc-work___deal-desk">Deal Desk</h2>
+<p><strong>What is the cost of keeping both promises?</strong></p>
+<p>The desk can keep both commitments for $2,235 or reconsider one for $3,025. Either of two releases recovers $790.</p>
+<p><strong>Decision.</strong> Price the joint constraint once. Show the owner both feasible alternatives and the work each would displace.</p>
+<p><strong>Change one input.</strong> Change resource availability and recompute the alternatives. A previously feasible exception can disappear.</p>
+<p><a href="https://github.com/MotiveGraph/deal-desk/blob/main/docs/bring-your-data.md">Map your inputs</a>   ·   <a href="https://github.com/MotiveGraph/deal-desk/blob/main/docs/example-decision.json">Read the output</a>   ·   <a href="https://github.com/MotiveGraph/deal-desk/blob/main/src/retention.mjs">Solver</a></p>
+<h2 id="doc-work___approval-graph">Approval Graph</h2>
+<p><strong>Which approvals depend on the corrected site?</strong></p>
+<p>Territory used the observed branch. Commission depended on territory. Credit used expected site and currency.</p>
+<p><strong>Decision.</strong> Reopen territory and commission. Keep the credit rationale visible because neither declared input changed.</p>
+<p><strong>Change one input.</strong> Mark the dependency register incomplete. A safe review can no longer say which decisions are unaffected.</p>
+<p><a href="https://github.com/MotiveGraph/approval-graph/blob/main/docs/bring-your-data.md">Map your inputs</a>   ·   <a href="https://github.com/MotiveGraph/approval-graph/blob/main/docs/example-decision.json">Read the output</a>   ·   <a href="https://github.com/MotiveGraph/approval-graph/blob/main/motivegraph/approval_impact.py">Dependency traversal</a></p>
+<h2 id="doc-work___wait-or-act">Wait or Act</h2>
+<p><strong>Can we afford to wait for clarification?</strong></p>
+<p>In a separate case, the desk can take $1,100 now. Asking costs $50. The fallback closes at minute 12. The current minute is six.</p>
+<p><strong>Decision.</strong> A two-minute delay risks $50. A six-minute delay risks $1,150 because the fallback is unavailable on silence. The desk needs a $1,050 floor.</p>
+<p><strong>Change one input.</strong> Move the answer from one minute before the deadline to the deadline itself. The guarantee disappears.</p>
+<p><a href="https://github.com/MotiveGraph/wait-or-act/blob/main/docs/bring-your-data.md">Map your inputs</a>   ·   <a href="https://github.com/MotiveGraph/wait-or-act/blob/main/docs/example-decision.json">Read the output</a>   ·   <a href="https://github.com/MotiveGraph/wait-or-act/blob/main/src/timing.mjs">Timing rules</a></p>
+<h2 id="doc-work___delivery-recovery">Delivery Recovery</h2>
+<p><strong>Did a timeout mean the action failed?</strong></p>
+<p>A provider applied decision 22 and lost the reply. The request remains unresolved locally.</p>
+<p><strong>Decision.</strong> Read the original event back. Confirm one effect and zero fresh submissions. If authorized, restore with a distinct event linked to decision 22.</p>
+<p><strong>Change one input.</strong> Check the journal after restoration. It should show two confirmed events, one compensation and no open duty.</p>
+<p><a href="https://github.com/MotiveGraph/delivery-recovery/blob/main/docs/bring-your-data.md">Map your inputs</a>   ·   <a href="https://github.com/MotiveGraph/delivery-recovery/blob/main/docs/example-decision.json">Read the output</a>   ·   <a href="https://github.com/MotiveGraph/delivery-recovery/blob/main/motivegraph_ledger/delivery.py">Delivery journal</a></p>
+<h2 id="doc-work___keep-exploring">Keep exploring</h2>
+<p>Trace a withdrawn site approval through a route, a quote and a queued draft. <a href="#doc-practice">Open the field notes</a> or <a href="#doc-decision">follow the decision</a>.</p><p class="raw"><a href="work.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
 <article id="doc-decision" tabindex="-1" aria-label="How a withdrawal reaches a queued draft"><h1 id="doc-decision___how-a-withdrawal-reaches-a-queued-draft">How a withdrawal reaches a queued draft</h1>
 <p><strong>This exercise uses fictional evidence, permissions and drafts.</strong></p>
 <div class="table" tabindex="0"><table><thead><tr><th>Boundary</th><th>Trusted input</th><th>Output</th><th>What must stop it</th></tr></thead><tbody><tr><td>Evidence</td><td>Subject, purpose, reader, effective time and time learned</td><td>Permitted source versions</td><td>A missing grant or revoked scope</td></tr><tr><td>Choice</td><td>Eligible alternatives, terms, capacity and deadlines</td><td>Feasible order and binding constraint</td><td>Missing target, unavailable resource or expired option</td></tr><tr><td>Review</td><td>Exact source set, order, price, dates and reviewer decision</td><td>A grant for one local draft</td><td>Any mismatch or expired review</td></tr><tr><td>Handoff</td><td>Current permission, payload revision and prior attempt</td><td>Local receipt or reserved uncertainty</td><td>Stale inputs or unresolved prior effect</td></tr></tbody></table></div>
@@ -63,9 +194,14 @@ button{border:1px solid var(--rule);color:var(--link);background:var(--paper);bo
 <h2 id="doc-decision___recover-a-lost-acknowledgement">Recover a lost acknowledgement</h2>
 <p>Imagine a local worker has started. A receipt may have been written elsewhere before the worker stopped. Keep the attempt ID and the reservation. Read back that same request. Confirm only on a matching receipt. Keep conflicting or partial evidence unresolved. A later withdrawal can prevent future work without rewriting a confirmed past effect.</p>
 <p>This is a design exercise. Timing, provider behavior and authority in a real system need separate verification. <a href="#doc-readme">Return to the four decisions</a></p><p class="raw"><a href="decision.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
-<article id="doc-design--readme" tabindex="-1" aria-label="Type and illustrations"><h1 id="doc-design--readme___type-and-illustrations">Type and illustrations</h1>
+<article id="doc-design--readme" tabindex="-1" aria-label="Motive Graph illustrations"><h1 id="doc-design--readme___motive-graph-illustrations">Motive Graph illustrations</h1>
+<p><a href="#doc-readme">Back to Motive Graph</a> · <a href="design/fonts.css">Typography</a> · <a href="design/theme.css">Page styles</a></p>
+<p>The graph distinguishes decisions that can reopen immediately from those waiting for a prerequisite. The schedule compares two commitments at the same capacity.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Illustration</th><th>Wide layout</th><th>Phone layout</th></tr></thead><tbody><tr><td>Header</td><td><a href="images/overview.svg">View wide</a></td><td><a href="images/overview-small.svg">View narrow</a></td></tr><tr><td>Dependency order</td><td><a href="images/dependencies.svg">View wide</a></td><td><a href="images/dependencies-small.svg">View narrow</a></td></tr><tr><td>Combined commitments</td><td><a href="images/decision.svg">View wide</a></td><td><a href="images/decision-small.svg">View narrow</a></td></tr></tbody></table></div>
+<p>The narrow drawings have their own typesetting. When reviewing changes, check both widths, the text alternative and the numerical labels against the underlying decision.</p>
+<h2 id="doc-design--readme___type-and-artwork-notices">Type and artwork notices</h2>
 <p>The original portfolio and Motive Graph drawings use the same ink, cobalt and paper palette as the sites. The drawings and marks retain their own ownership.</p>
-<p>The embedded typefaces come with their own terms. Read the notices for <a href="design/geist-OFL.txt">Geist</a>, <a href="design/ibm-plex-mono-OFL.txt">IBM Plex Mono</a> and <a href="design/newsreader-OFL.txt">Newsreader</a>.</p><p class="raw"><a href="design/README.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
+<p>The embedded typefaces come with their own terms. Read the notices for <a href="design/geist-OFL.txt">Geist</a>, <a href="design/ibm-plex-mono-OFL.txt">the monospace face</a> and <a href="design/newsreader-OFL.txt">Newsreader</a>.</p><p class="raw"><a href="design/README.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
 <article id="doc-practice" tabindex="-1" aria-label="Motive Graph"><h1 id="doc-practice___motive-graph">Motive Graph</h1>
 <p><strong>This fictional delivery example uses made-up stops, approvals and prices.</strong></p>
 <p><strong>The price is $427.50. The trip is 22 units. Why stop the draft?</strong></p>
@@ -76,40 +212,7 @@ button{border:1px solid var(--rule);color:var(--link);background:var(--paper);bo
 <p>An operator can challenge a decision by removing one source. An engineer can test whether a new alternative, an expired permission or a restart changes the result. An uncertain handoff keeps its reservation while the team investigates.</p>
 <h2 id="doc-practice___try-the-next-constraint">Try the next constraint</h2>
 <p>Suppose a customer can receive a delivery before Sunday. Sales can ask about Friday availability but cannot see the crew schedule. If the worst extra cost of a Friday solution is $60, a $59 allowance rules it out. A $45 Saturday alternative that works in every schedule still fits. Changing one dollar can change which question is worth asking.</p>
-<p>These examples use invented schedules and local previews. A feasible plan still requires current authority. When rules change, preserve the old decision and verify the new one against a fresh case.</p><p class="raw"><a href="practice.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article>
-<article id="doc-work" tabindex="-1" aria-label="Four worked decisions"><h1 id="doc-work___four-worked-decisions">Four worked decisions</h1>
-<p><a href="#doc-readme">Profile</a> · <a href="Review.html">Interactive example</a> · <a href="#doc-practice">Additional scenarios</a></p>
-<p>Use the questions before reading the answer. Every example uses fictional data. The cases use separate records and assumptions.</p>
-<h2 id="doc-work___deal-desk">Deal Desk</h2>
-<p><strong>What is the cost of keeping both promises?</strong></p>
-<p>The desk can keep both commitments for $2,235 or reconsider one for $3,025. Either of two releases recovers $790.</p>
-<p><strong>Decision</strong></p>
-<p>Price the joint constraint once. Show the owner both feasible alternatives and the work each would displace.</p>
-<p><strong>Change one input</strong></p>
-<p>Change resource availability and recompute the alternatives. A previously feasible exception can disappear.</p>
-<h2 id="doc-work___approval-graph">Approval Graph</h2>
-<p><strong>Which approvals depend on the corrected site?</strong></p>
-<p>Territory used the observed branch. Commission depended on territory. Credit used expected site and currency.</p>
-<p><strong>Decision</strong></p>
-<p>Reopen territory and commission. Keep the credit rationale visible because neither declared input changed.</p>
-<p><strong>Change one input</strong></p>
-<p>Mark the dependency register incomplete. A safe review can no longer say which decisions are unaffected.</p>
-<h2 id="doc-work___wait-or-act">Wait or Act</h2>
-<p><strong>Can we afford to wait for clarification?</strong></p>
-<p>In a separate case, the desk can take $1,100 now. Asking costs $50. The fallback closes at minute 12. The current minute is six.</p>
-<p><strong>Decision</strong></p>
-<p>A two-minute delay risks $50. A six-minute delay risks $1,150 because the fallback is unavailable on silence. The desk needs a $1,050 floor.</p>
-<p><strong>Change one input</strong></p>
-<p>Move the answer from one minute before the deadline to the deadline itself. The guarantee disappears.</p>
-<h2 id="doc-work___delivery-recovery">Delivery Recovery</h2>
-<p><strong>Did a timeout mean the action failed?</strong></p>
-<p>A provider applied decision 22 and lost the reply. The request remains unresolved locally.</p>
-<p><strong>Decision</strong></p>
-<p>Read the original event back. Confirm one effect and zero fresh submissions. If authorized, restore with a distinct event linked to decision 22.</p>
-<p><strong>Change one input</strong></p>
-<p>Check the journal after restoration. It should show two confirmed events, one compensation and no open duty.</p>
-<h2 id="doc-work___keep-exploring">Keep exploring</h2>
-<p>Trace a withdrawn site approval through a route, a quote and a queued draft. <a href="#doc-practice">Open the field notes</a> or <a href="#doc-decision">follow the decision</a>.</p><p class="raw"><a href="work.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article></main></div>
+<p>These examples use invented schedules and local previews. A feasible plan still requires current authority. When rules change, preserve the old decision and verify the new one against a fresh case.</p><p class="raw"><a href="practice.md">Markdown source</a> · <a href="#doc-readme">Back to overview</a></p></article></main></div>
 <script>
 const pages=[...document.querySelectorAll('article')], items=[...document.querySelectorAll('nav a')]
 const aside=document.querySelector('aside'), menu=aside.querySelector('button'), search=document.querySelector('#find')
@@ -124,10 +227,26 @@ function setMenu(open){
   menu.setAttribute('aria-expanded',String(open))
   if(open) search.focus()
 }
+const jump=document.querySelector('#section-nav')
+const choose=jump.querySelector('select')
+function updateSections(article,el){
+  const heads=[...article.querySelectorAll('h2[id]')]
+  jump.hidden=heads.length<2
+  choose.replaceChildren(new Option('Top of this guide',article.id))
+  for(const h of heads)choose.add(new Option(h.textContent,h.id))
+  choose.value=heads.includes(el)?el.id:article.id
+}
+choose.addEventListener('change',()=>{
+  const target=document.getElementById(choose.value)
+  if(!target)return
+  if(location.hash==='#'+target.id)display(true)
+  else location.hash=target.id
+})
 function display(focus){
   const target=document.getElementById(location.hash.slice(1))||pages[0]
   const here=target.closest('article')||pages[0]
   setMenu(false)
+  updateSections(here,target)
   if(search.value){search.value="";filter()}
   items.forEach((a,i)=>{
     pages[i].hidden=pages[i]!==here

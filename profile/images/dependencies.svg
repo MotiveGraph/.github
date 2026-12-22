@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="402" viewBox="0 0 1100 402" role="img" aria-labelledby="t d">
+<title id="t">One site changes. Two approvals reopen.</title><desc id="d">Fictional dependency graph. Territory depends on the site. Commission depends on territory. Independent credit evidence stays valid.</desc>
+<rect width="1100" height="402" fill="#0e142a"/>
+<text x="32" y="46" fill="#94b2ff" font-family="Consolas,monospace" font-size="17" font-weight="530" text-anchor="start" letter-spacing="0.22" style="font-variant-numeric:tabular-nums">APPROVAL GRAPH   /   CORRECTION</text>
+<text x="1068" y="46" fill="#bfcdf2" font-family="Consolas,monospace" font-size="17" font-weight="535" text-anchor="end" letter-spacing="0" style="font-variant-numeric:tabular-nums">FICTIONAL RECORDS</text>
+<text x="30" y="116" fill="#ffffff" font-family="Newsreader,Georgia,serif" font-size="51" font-weight="480" text-anchor="start" letter-spacing="-1.2" style="font-variant-numeric:tabular-nums">One site changes. Two approvals reopen.</text>
+<path d="M32 148H1068" fill="none" stroke="#2d3958" stroke-width="1.5" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62 211H404M420 211H754" fill="none" stroke="#94b2ff" stroke-width="3" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M365 205L373 211L365 217" fill="none" stroke="#94b2ff" stroke-width="2" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M718 205L726 211L718 217" fill="none" stroke="#94b2ff" stroke-width="2" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="62" cy="211" r="11" stroke="#94b2ff" stroke-width="1" opacity="0.71" fill="none"/>
+<circle cx="62" cy="211" r="16" stroke="#94b2ff" stroke-width="1" opacity="0.56" fill="none"/>
+<circle cx="62" cy="211" r="21" stroke="#94b2ff" stroke-width="1" opacity="0.41" fill="none"/>
+<circle cx="62" cy="211" r="26" stroke="#94b2ff" stroke-width="1" opacity="0.26" fill="none"/>
+<circle cx="62" cy="211" r="31" stroke="#94b2ff" stroke-width="1" opacity="0.12" fill="none"/>
+<circle cx="62" cy="211" r="8" stroke="#94b2ff" stroke-width="2.5" fill="#0e142a"/>
+<circle cx="62" cy="211" r="3" stroke="#94b2ff" stroke-width="2.5" fill="#94b2ff"/>
+<text x="41" y="271" fill="#ffffff" font-family="Geist,Arial,sans-serif" font-size="27" font-weight="610" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">Site corrected</text>
+<text x="41" y="306" fill="#bfcdf2" font-family="Geist,Arial,sans-serif" font-size="22" font-weight="520" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">New office evidence</text>
+<circle cx="414" cy="211" r="10" stroke="#94b2ff" stroke-width="2.5" fill="#94b2ff"/>
+<text x="393" y="271" fill="#ffffff" font-family="Geist,Arial,sans-serif" font-size="27" font-weight="610" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">Territory reopens</text>
+<text x="393" y="306" fill="#bfcdf2" font-family="Geist,Arial,sans-serif" font-size="22" font-weight="520" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">Review the owner first</text>
+<circle cx="764" cy="211" r="10" stroke="#94b2ff" stroke-width="2.5" fill="#0e142a"/>
+<text x="743" y="271" fill="#ffffff" font-family="Geist,Arial,sans-serif" font-size="27" font-weight="610" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">Commission waits</text>
+<text x="743" y="306" fill="#bfcdf2" font-family="Geist,Arial,sans-serif" font-size="22" font-weight="520" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">Depends on territory</text>
+<path d="M32 338H1068" fill="none" stroke="#2d3958" stroke-width="1.5" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="54" cy="370" r="8" stroke="#bfcdf2" stroke-width="2.5" fill="#0e142a"/>
+<text x="87" y="378" fill="#ffffff" font-family="Geist,Arial,sans-serif" font-size="23" font-weight="615" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">Credit stays valid</text>
+<text x="377" y="378" fill="#bfcdf2" font-family="Geist,Arial,sans-serif" font-size="21" font-weight="520" text-anchor="start" letter-spacing="0" style="font-variant-numeric:tabular-nums">Its evidence is independent of the corrected office.</text>
+</svg>
