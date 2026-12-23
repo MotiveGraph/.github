@@ -1,6 +1,6 @@
 # Four decisions inside an agent harness
 
-[Profile](README.md) · [Offline case](Review.html) · [Additional scenarios](practice.md)
+[Profile](README.md) · [Read a seller brief](seller-brief.md) · [Offline case](Review.html) · [Additional scenarios](practice.md)
 
 Follow the constraints on an offer, the facts behind its approvals, the expiry of a fallback and the result of an attempted write. Each component runs independently. These cases use separate fictional records.
 
@@ -8,7 +8,7 @@ Follow the constraints on an offer, the facts behind its approvals, the expiry o
 
 **What is the cost of keeping both promises?**
 
-The desk can keep both commitments for $2,235 or reconsider one for $3,025. Either of two releases recovers $790.
+The desk can keep both commitments for $2,235 or reconsider one for $3,025. Either of two releases recovers $790. [Compare the schedules](images/decision.svg) or [use the phone view](images/decision-small.svg).
 
 **Decision.** Price the joint constraint once. Show the owner both feasible alternatives and the work each would displace.
 

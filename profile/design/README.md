@@ -4,9 +4,12 @@
 
 The graph distinguishes decisions that can reopen immediately from those waiting for a prerequisite. The schedule compares two commitments at the same capacity.
 
+The four points on the header connect market signals, buyer evidence, business constraints and the agent. The [timing example](../seller-brief.md) shows the downside of waiting at each whole minute. The original offer expires exactly at 10:12.
+
 | Illustration | Wide layout | Phone layout |
 | --- | --- | --- |
 | Header | [View wide](../images/overview.svg) | [View narrow](../images/overview-small.svg) |
+| Time to act | [View wide](../images/window.svg) | [View narrow](../images/window-small.svg) |
 | Dependency order | [View wide](../images/dependencies.svg) | [View narrow](../images/dependencies-small.svg) |
 | Combined commitments | [View wide](../images/decision.svg) | [View narrow](../images/decision-small.svg) |
 
