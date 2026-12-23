@@ -28,6 +28,10 @@ The reviewer can reopen territory immediately. Commission must wait for the revi
 
 [Read the dependency traversal](https://github.com/MotiveGraph/approval-graph/blob/main/motivegraph/approval_impact.py) · [Map an approval register](https://github.com/MotiveGraph/approval-graph/blob/main/docs/bring-your-data.md)
 
+## Follow a disputed deal
+
+Start with the source and staged records in [CRM Diff](https://github.com/samuelgtm/crm-diff). If the office changes, keep the original deadline when [Deal Triage](https://github.com/samuelgtm/deal-triage) transfers the review. Give [Approval Graph](https://github.com/MotiveGraph/approval-graph) the correction receipt and the decisions that used that office. The reviewer should be able to explain both why territory reopened and why credit stayed closed.
+
 ## Four components you can inspect
 
 | Decision | Public component | What to inspect |
