@@ -40,7 +40,7 @@ A new quote can be ready for internal review while the original price remains bi
 
 - [**Approval Graph**](https://github.com/MotiveGraph/approval-graph) finds affected decisions and orders the reviews after a correction.
 - [**Deal Desk**](https://github.com/MotiveGraph/deal-desk) tests which offers fit available capacity and shows the cost of keeping existing promises.
-- [**Wait or Act**](https://github.com/MotiveGraph/wait-or-act) finds the last moment a seller can ask a question and still keep a fallback.
+- [**Wait or Act**](https://github.com/MotiveGraph/deal-desk/tree/main/wait-or-act) finds the last moment a seller can ask a question and still keep a fallback.
 - [**Delivery Recovery**](https://github.com/MotiveGraph/delivery-recovery) checks whether a timed-out write succeeded before another attempt.
 
 [**Choose a component and inspect its output**](work.md) · [Explore the agent skills at ai-gtm.co](https://github.com/ai-gtm-co/revenue-skills)

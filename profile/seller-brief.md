@@ -1,6 +1,6 @@
 # When a five-minute wait is the limit
 
-[Motive Graph](README.md) · [Agent architecture](architecture.md) · [Wait or Act](https://github.com/MotiveGraph/wait-or-act) · [Calendar replay](https://github.com/samuelgtm/samuelgtm/blob/main/seller-day.md)
+[Motive Graph](README.md) · [Agent architecture](architecture.md) · [Wait or Act](https://github.com/MotiveGraph/deal-desk/tree/main/wait-or-act) · [Calendar replay](https://github.com/samuelgtm/samuelgtm/blob/main/seller-day.md)
 
 A seller can secure a $1,100 order for one site now. The buyer could include a second site and bring the order to $1,600. Checking availability costs $50 even if the buyer stays silent. The deal owner requires at least $1,050 after that cost.
 
@@ -16,14 +16,14 @@ This is a fictional example. The code compares two offer values and uses whole m
 
 ## Replay both outcomes
 
-From the root of [Wait or Act](https://github.com/MotiveGraph/wait-or-act), use Node.js 22.18 or later. Both commands run locally.
+From the [Wait or Act module directory](https://github.com/MotiveGraph/deal-desk/tree/main/wait-or-act), use Node.js 22.18 or later. Both commands run locally.
 
 ~~~sh
 node wait.mjs examples/early.json --json
 node wait.mjs examples/late.json --json
 ~~~
 
-The [early](https://github.com/MotiveGraph/wait-or-act/blob/main/examples/early.json) and [late](https://github.com/MotiveGraph/wait-or-act/blob/main/examples/late.json) inputs differ only in the delay. Compare `selected` for each result. The `periods` array gives every interval where the same decision holds.
+The [early](https://github.com/MotiveGraph/deal-desk/blob/main/wait-or-act/examples/early.json) and [late](https://github.com/MotiveGraph/deal-desk/blob/main/wait-or-act/examples/late.json) inputs differ only in the delay. Compare `selected` for each result. The `periods` array gives every interval where the same decision holds.
 
 | Outcome | Reply at 10:08 | Reply at 10:12 |
 | --- | ---: | ---: |
@@ -37,7 +37,7 @@ The example assigns half the weight to yes, a quarter to no and a quarter to sil
 
 **Five minutes is the limit in this model.** At 10:11 the fallback is available. At 10:12 it has expired, so a negative answer or silence leaves only the fee. The $1,600 offer expires at 10:14. For a real decision, subtract any time needed to verify, approve and execute. If those steps need two whole minutes, plan for a reply by 10:09.
 
-[Compare saved results](https://github.com/MotiveGraph/wait-or-act/blob/main/docs/results.json) · [Read the implementation](https://github.com/MotiveGraph/wait-or-act/blob/main/src/wait-review.mjs) · [Map your policy](https://github.com/MotiveGraph/wait-or-act/blob/main/docs/bring-your-data.md)
+[Compare saved results](https://github.com/MotiveGraph/deal-desk/blob/main/wait-or-act/docs/results.json) · [Read the implementation](https://github.com/MotiveGraph/deal-desk/blob/main/wait-or-act/src/wait-review.mjs) · [Map your policy](https://github.com/MotiveGraph/deal-desk/blob/main/wait-or-act/docs/bring-your-data.md)
 
 ## From a timing check to the seller’s calendar
 

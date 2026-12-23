@@ -8,7 +8,7 @@
 
 - **Evidence changed.** Give [Approval Graph](https://github.com/MotiveGraph/approval-graph) the correction, the decision readback and the dependency register. It identifies which reviewers can act now.
 - **Capacity changed.** Give [Deal Desk](https://github.com/MotiveGraph/deal-desk) the available schedule and existing commitments. It returns feasible alternatives and the value at stake.
-- **Time is running out.** Give [Wait or Act](https://github.com/MotiveGraph/wait-or-act) the offers, deadlines and minimum acceptable outcome. It calculates how much time remains to ask a buyer a question.
+- **Time is running out.** Give [Wait or Act](https://github.com/MotiveGraph/deal-desk/tree/main/wait-or-act) the offers, deadlines and minimum acceptable outcome. It calculates how much time remains to ask a buyer a question.
 - **A response went missing.** Give [Delivery Recovery](https://github.com/MotiveGraph/delivery-recovery) the operation identity and destination evidence. It separates confirmed effects from unresolved attempts.
 
 ## How the components fit an agent harness
@@ -58,7 +58,7 @@ In a separate case, the desk can take $1,100 now. Asking costs $50. The fallback
 
 **Change one input.** Move the answer from one minute before the deadline to the deadline itself. The guarantee disappears.
 
-[Map your inputs](https://github.com/MotiveGraph/wait-or-act/blob/main/docs/bring-your-data.md) &nbsp; · &nbsp; [Read the output](https://github.com/MotiveGraph/wait-or-act/blob/main/docs/example-decision.json) &nbsp; · &nbsp; [Timing rules](https://github.com/MotiveGraph/wait-or-act/blob/main/src/timing.mjs)
+[Map your inputs](https://github.com/MotiveGraph/deal-desk/blob/main/wait-or-act/docs/bring-your-data.md) &nbsp; · &nbsp; [Read the output](https://github.com/MotiveGraph/deal-desk/blob/main/wait-or-act/docs/example-decision.json) &nbsp; · &nbsp; [Timing rules](https://github.com/MotiveGraph/deal-desk/blob/main/wait-or-act/src/timing.mjs)
 
 ## Delivery Recovery
 
