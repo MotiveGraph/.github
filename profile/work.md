@@ -13,7 +13,9 @@
 
 ## How the components fit an agent harness
 
-Rebuild the plan when evidence changes. Bind each proposed action to a target revision, a policy and an accountable owner. At execution, recheck permission. Compare the destination with the requested change before marking the action complete.
+When a quote changes, [check the exact offer](https://github.com/MotiveGraph/deal-desk/blob/3580c7b2ab4bb45f685c7b0ec8d04b5a1ed9e881/docs/combined.md#verify-a-specific-offer) against the reviewed terms, including the alternatives that lost. Then [reopen the approvals](https://github.com/MotiveGraph/approval-graph/blob/a09e65a9aefa25fc7342068e6868a712f50114c7/README.md#which-approvals-reopen) that depend on the changed facts. If delivery stops mid-request, [reconcile the attempt](https://github.com/MotiveGraph/delivery-recovery/blob/23e7fe4c161c78038ac1a36d4457b46a4f0c2a05/docs/retry-or-not.md#recover-a-stopped-worker) before retrying.
+
+In the [deadline replay](https://github.com/ai-gtm-co/revenue-skills/blob/59ce62885a39c4593cd00ea7f3ef42277080d511/docs/routes.md#replay-a-single-repair), a faster reply clears the timing check. The branch approval remains on hold. The agent can explain what changed and who still needs to decide.
 
 For an implemented handoff, follow [a CRM correction across three repositories](https://github.com/samuelgtm/samuelgtm/blob/main/work.md#follow-a-correction-across-three-repositories). For the agent tasks that feed a review, start with [Revenue Skills at ai-gtm.co](https://github.com/ai-gtm-co/revenue-skills).
 
