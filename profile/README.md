@@ -19,6 +19,8 @@ python -I -B -S handoff.py --example --brief
 
 Expect HOLD (3). One reviewer can start now. The second needs the first decision. Open the dependency evidence before changing either approval.
 
+**What should the operator do next?** [Replay a site correction](https://github.com/samuelgtm/crm-diff/blob/a974586b378e732b081a86857233e040e953a78a/docs/correction.md) in CRM Diff to see what the team knew before a steward resolved the evidence. Then [rehearse a territory change](https://github.com/ai-gtm-co/revenue-skills/blob/ac134d21c754b9385d2c58b3681222073fe2aa2b/docs/portable.md) with Revenue Skills, Approval Graph and Delivery Recovery. Withdrawn permission stops dispatch. A missing confirmation after dispatch calls for a receipt check before anyone retries.
+
 For a promise competing for specialist time, [compare the offers](https://github.com/MotiveGraph/deal-desk). For a lost response after a write, [rehearse recovery](https://github.com/MotiveGraph/delivery-recovery). These local examples use fictional records and take no live action.
 
 ## The seller starts with a plan
