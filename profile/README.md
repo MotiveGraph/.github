@@ -9,6 +9,18 @@
 
 [**Explore the architecture**](https://motivegraph.com/#architecture) · [Read the engineering guide](architecture.md) · [Run the components](work.md) · [See a seller’s day](https://github.com/samuelgtm/samuelgtm/blob/main/seller-day.md)
 
+## Run one decision locally
+
+A buyer corrects the office on a deal. [Approval Graph](https://github.com/MotiveGraph/approval-graph) shows which two reviews reopen and why credit can stand. Run the example inside that repository with Python 3.12.
+
+~~~sh
+python -I -B -S handoff.py --example --brief
+~~~
+
+Expect HOLD (3). One reviewer can start now. The second needs the first decision. Open the dependency evidence before changing either approval.
+
+For a promise competing for specialist time, [compare the offers](https://github.com/MotiveGraph/deal-desk). For a lost response after a write, [rehearse recovery](https://github.com/MotiveGraph/delivery-recovery). These local examples use fictional records and take no live action.
+
 ## The seller starts with a plan
 
 The goal is a calendar that changes as the business changes. Agents research the buying group, keep the CRM current and update the account plan between calls. The seller sees **who needs them, why the timing matters and what decision they can help the buyer make.**
