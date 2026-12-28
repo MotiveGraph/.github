@@ -21,7 +21,17 @@ Expect HOLD (3). One reviewer can start now. The second needs the first decision
 
 **What should the operator do next?** [Replay a site correction](https://github.com/samuelgtm/crm-diff/blob/a974586b378e732b081a86857233e040e953a78a/docs/correction.md) in CRM Diff to see what the team knew before a steward resolved the evidence. Then [rehearse a territory change](https://github.com/ai-gtm-co/revenue-skills/blob/ac134d21c754b9385d2c58b3681222073fe2aa2b/docs/portable.md) with Revenue Skills, Approval Graph and Delivery Recovery. Withdrawn permission stops dispatch. A missing confirmation after dispatch calls for a receipt check before anyone retries.
 
-For a promise competing for specialist time, [compare the offers](https://github.com/MotiveGraph/deal-desk). For a lost response after a write, [rehearse recovery](https://github.com/MotiveGraph/delivery-recovery). These local examples use fictional records and take no live action.
+## Two sellers promise the last available crew
+
+Both sellers see an open slot. One accepts first. What can the second seller safely promise? Follow the winning offer through two possible failures. Permission can change before dispatch, or the reply can go missing after dispatch.
+
+| At this point | Try the local example | What to check |
+|---|---|---|
+| Offer | [Deal Desk](https://github.com/MotiveGraph/deal-desk/blob/main/docs/concurrent-offers.md) | Reverse the seller order. Check remaining capacity and what a buyer could infer from both offers. |
+| Dispatch | [Approval Graph](https://github.com/MotiveGraph/approval-graph/blob/main/docs/execution.md) | Change a dependency or withdraw permission after approval. Does the old approval still cover this action? |
+| Lost reply | [Delivery Recovery](https://github.com/MotiveGraph/delivery-recovery/blob/main/docs/receiver.md) | Compare a delayed request with a completed request whose receipt expired. What can the sender prove? |
+
+These fictional examples run locally. [Try Decision Bench](https://github.com/MotiveGraph/decision-bench) to score when an agent acts, waits or asks for evidence. [Explore the experiments](https://motivegraph.com/#lab) or [read the whitepaper](https://motivegraph.com/#whitepaper).
 
 ## The seller starts with a plan
 
