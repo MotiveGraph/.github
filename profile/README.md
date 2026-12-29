@@ -31,6 +31,8 @@ Both sellers see an open slot. One accepts first. What can the second seller saf
 | Dispatch | [Approval Graph](https://github.com/MotiveGraph/approval-graph/blob/main/docs/execution.md) | Change a dependency or withdraw permission after approval. Does the old approval still cover this action? |
 | Lost reply | [Delivery Recovery](https://github.com/MotiveGraph/delivery-recovery/blob/main/docs/receiver.md) | Compare a delayed request with a completed request whose receipt expired. What can the sender prove? |
 
+**Can the seller still ask about a discount?** Use the [Deal Desk source](https://github.com/MotiveGraph/deal-desk/blob/729558edb562b4593feeb30735a10178af7d5296/check_commitment.py) on `main`. This check was added after v0.4.0. From the repository root, use Python 3.12 and Node.js 22.18 or newer to run `python -I -B -S check_commitment.py`. The fictional offer expires at minute 10. A two-minute wait starting at minute 7 allows review. Start at minute 8 and the reply lands exactly at expiry, so the decision is `HOLD`.
+
 These fictional examples run locally. [Try Decision Bench](https://github.com/MotiveGraph/decision-bench) to score when an agent acts, waits or asks for evidence. [Explore the experiments](https://motivegraph.com/#lab) or [read the whitepaper](https://motivegraph.com/#whitepaper).
 
 ## The seller starts with a plan
